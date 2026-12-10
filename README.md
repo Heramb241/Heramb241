@@ -1,16 +1,109 @@
-## Hi there 👋
+# Hi, I'm Heramb Somthankar 👋
 
-<!--
-**Heramb241/Heramb241** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software developer for AI and test automation | Python • PyTest • Playwright • GitLab CI • Machine Learning**
 
-Here are some ideas to get you started:
+I build test automation and ML for industrial systems. Right now I work at Achtwerk GmbH in Bremen on a product that monitors network traffic in connected industrial (IT/OT) systems. I came into software from mechanical and production engineering (M.Sc. Networked Production Engineering, RWTH Aachen), so I like problems where code meets real machines.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📍 Bremen, Germany
+
+---
+
+## 🛠️ Tech Stack
+
+**Languages and testing**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Pytest](https://img.shields.io/badge/PyTest-0A9EDC?style=flat&logo=pytest&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat&logo=playwright&logoColor=white)
+![Behave](https://img.shields.io/badge/Behave%20%2F%20Gherkin-23D96C?style=flat&logo=cucumber&logoColor=white)
+![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat&logo=mathworks&logoColor=white)
+
+**CI/CD, containers and infrastructure**
+
+![GitLab CI](https://img.shields.io/badge/GitLab%20CI-FC6D26?style=flat&logo=gitlab&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![k3s](https://img.shields.io/badge/k3s-FFC61C?style=flat&logo=k3s&logoColor=black)
+![Linux](https://img.shields.io/badge/Debian%20Linux-A81D33?style=flat&logo=debian&logoColor=white)
+![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=flat&logo=proxmox&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+
+**Data and machine learning**
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow%20%2F%20Keras-FF6F00?style=flat&logo=tensorflow&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat)
+
+**Databases, networks and industrial protocols**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat&logo=wireshark&logoColor=white)
+![Zeek](https://img.shields.io/badge/Zeek-4B5563?style=flat)
+![OPC UA](https://img.shields.io/badge/OPC%20UA-0F4C81?style=flat)
+![MQTT](https://img.shields.io/badge/MQTT-660066?style=flat&logo=mqtt&logoColor=white)
+
+---
+
+## 🚀 Featured Projects
+
+### 🔁 CI/CD test pipeline with containers and quality gates
+A GitLab CI pipeline for a Python REST API with PostgreSQL. Seven stages: linting (ruff), unit and integration tests with PyTest, static analysis (mypy, bandit), container build, deployment to a local single-node k3s cluster, then end-to-end tests against the running container. 61 tests, 86 % coverage, and the pipeline fails below 85 %.
+`Python` `PyTest` `GitLab CI` `Docker` `k3s` `PostgreSQL`
+🔒 Private repository, access on request
+
+### 📉 SPYI dip-buying bot (paper trading)
+A rule-based bot that watches an S&P 500 ETF and decides small buys from a fixed monthly budget. SQLite ledger with versioned migrations and append-only tables, exact decimal money handling, and Telegram alerts. 237 pytest tests with a fake broker and fake clock. Built with Claude Code, code reviewed by me.
+`Python` `SQLite` `Pydantic` `REST APIs` `Telegram Bot API` `pytest`
+🔒 Private repository, access on request
+
+### 🔍 Metal surface defect detection (TechLabs Aachen)
+Image classification of metal surface defects with SVM, CNN and transfer learning. Best model above 92 %.
+`Python` `CNN` `Transfer Learning` `SVM`
+
+### ⚙️ ML model benchmarking across platforms (Fraunhofer IPT)
+Ran the same ML model as ONNX on a Beckhoff PLC, on CODESYS with a Raspberry Pi, and in the cloud, then compared inference time and accuracy.
+`ONNX` `Beckhoff PLC` `CODESYS` `Raspberry Pi`
+
+### 📄 Publication: Surface Defect Detection of Magnetic Tiles using CNNs
+I did the ML part: training and evaluating the CNN in MATLAB.
+[Read on ResearchGate](https://www.researchgate.net/publication/360243090)
+
+---
+
+## 📊 GitHub Stats
+
+<p align="left">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=GITHUB_USERNAME&show_icons=true&hide_border=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GITHUB_USERNAME&layout=compact&hide_border=true" alt="Most used languages" />
+</p>
+
+<p align="left">
+  <img src="https://streak-stats.demolab.com?user=GITHUB_USERNAME&hide_border=true" alt="GitHub streak" />
+</p>
+
+<p align="left">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=GITHUB_USERNAME&hide_border=true" alt="Contribution graph" />
+</p>
+
+---
+
+## 🎯 A Bit More
+
+🌱 **Currently learning:** RAG and agentic AI (IBM course on Coursera)
+
+💬 **Ask me about:** test automation with PyTest and Playwright, GitLab CI pipelines, ML on industrial data
+
+⚡ **Fun fact:** I once overfitted a model on purpose. For extracting rules from plant data, that was exactly the goal.
+
+---
+
+## 📫 Contact
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/herambsomthankar)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:herambsomthankar@gmail.com)
+
+📧 Email: herambsomthankar@gmail.com
+🔗 LinkedIn: [linkedin.com/in/herambsomthankar](https://www.linkedin.com/in/herambsomthankar)
