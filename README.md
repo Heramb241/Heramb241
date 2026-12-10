@@ -73,23 +73,6 @@ I did the ML part: training and evaluating the CNN in MATLAB.
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="left">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=GITHUB_USERNAME&show_icons=true&hide_border=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GITHUB_USERNAME&layout=compact&hide_border=true" alt="Most used languages" />
-</p>
-
-<p align="left">
-  <img src="https://streak-stats.demolab.com?user=GITHUB_USERNAME&hide_border=true" alt="GitHub streak" />
-</p>
-
-<p align="left">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=GITHUB_USERNAME&hide_border=true" alt="Contribution graph" />
-</p>
-
----
-
 ## 🎯 A Bit More
 
 🌱 **Currently learning:** RAG and agentic AI (IBM course on Coursera)
