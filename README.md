@@ -35,6 +35,9 @@ I build test automation and ML for industrial systems. Right now I work at Achtw
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat&logo=ollama&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
 
 **Databases, networks and industrial protocols**
 
@@ -48,6 +51,11 @@ I build test automation and ML for industrial systems. Right now I work at Achtw
 ---
 
 ## 🚀 Featured Projects
+
+### 📚 Smart Document Assistant (local RAG app)
+Upload a PDF, Word, text or Markdown file, ask a question in plain language, and get an answer with the page it came from. If the answer isn't in the document, it says so instead of guessing. Everything runs on your own machine with Ollama, so documents never leave the laptop. Confidential files can be locked behind a password. An evaluation script checks answer quality on a test handbook: in the last run, 15 of 15 answers cited the right page and 10 of 10 out-of-scope questions were refused. Built with Claude Code, code reviewed by me.
+`Python` `LangChain` `Ollama` `FAISS` `Streamlit` `pytest` `GitHub Actions`
+👉 [View the repository](https://github.com/Heramb241/smart_document_assistant)
 
 ### 🔁 CI/CD test pipeline with containers and quality gates
 A GitLab CI pipeline around a FastAPI REST service with PostgreSQL. Seven stages: linting (ruff), unit and integration tests with PyTest, static analysis (mypy, bandit), container build, deployment to a local single-node k3s cluster, then end-to-end tests against the running container. 61 tests, 86 % coverage, and the pipeline fails below 85 %.
