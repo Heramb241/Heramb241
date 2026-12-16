@@ -50,14 +50,14 @@ I build test automation and ML for industrial systems. Right now I work at Achtw
 ## 🚀 Featured Projects
 
 ### 🔁 CI/CD test pipeline with containers and quality gates
-A GitLab CI pipeline for a Python REST API with PostgreSQL. Seven stages: linting (ruff), unit and integration tests with PyTest, static analysis (mypy, bandit), container build, deployment to a local single-node k3s cluster, then end-to-end tests against the running container. 61 tests, 86 % coverage, and the pipeline fails below 85 %.
-`Python` `PyTest` `GitLab CI` `Docker` `k3s` `PostgreSQL`
-🔒 Private repository, access on request
+A GitLab CI pipeline around a FastAPI REST service with PostgreSQL. Seven stages: linting (ruff), unit and integration tests with PyTest, static analysis (mypy, bandit), container build, deployment to a local single-node k3s cluster, then end-to-end tests against the running container. 61 tests, 86 % coverage, and the pipeline fails below 85 %.
+`Python` `FastAPI` `PyTest` `GitLab CI` `Docker` `k3s` `PostgreSQL`
+👉 [View the repository](https://github.com/Heramb241/heating-device-api)
 
 ### 📉 SPYI dip-buying bot (paper trading)
 A rule-based bot that watches an S&P 500 ETF and decides small buys from a fixed monthly budget. SQLite ledger with versioned migrations and append-only tables, exact decimal money handling, and Telegram alerts. 237 pytest tests with a fake broker and fake clock. Built with Claude Code, code reviewed by me.
 `Python` `SQLite` `Pydantic` `REST APIs` `Telegram Bot API` `pytest`
-🔒 Private repository, access on request
+👉 [View the repository](https://github.com/Heramb241/spyi_investment_strategy)
 
 ### 🔍 Metal surface defect detection (TechLabs Aachen)
 Image classification of metal surface defects with SVM, CNN and transfer learning. Best model above 92 %.
